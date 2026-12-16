@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-15T07:10:07.426121Z",
+  "builtAt": "2026-12-16T04:42:45.164172Z",
   "totals": {
     "statesAndDistricts": 14,
     "views": 26569,
@@ -13,8 +13,8 @@
       "official": 1622
     },
     "availabilityCounts": {
-      "available": 17390,
-      "unavailable": 1950,
+      "available": 17392,
+      "unavailable": 1948,
       "stale": 51,
       "official": 1557,
       "unchecked": 5621
@@ -386,23 +386,23 @@
         "official": 465
       },
       "availabilityCounts": {
-        "available": 2769,
-        "unavailable": 872,
+        "available": 2771,
+        "unavailable": 870,
         "unchecked": 4,
         "official": 465
       },
       "imageStatusCounts": {
-        "available": 2736,
-        "unavailable": 909,
+        "available": 2735,
+        "unavailable": 910,
         "unchecked": 465
       },
       "videoStatusCounts": {
-        "available": 1426,
-        "unavailable": 745,
-        "unchecked": 155
+        "unchecked": 152,
+        "available": 1433,
+        "unavailable": 741
       },
       "sourceUpdatedAt": "2026-11-04T06:20:14Z",
-      "auditCheckedAt": "2026-12-15T07:10:03Z",
+      "auditCheckedAt": "2026-12-16T04:42:42Z",
       "source": "Caltrans CWWP2 and official Santa Clara County local-road viewer",
       "sourceUrl": "https://cwwp2.dot.ca.gov/closed-circuit-television-cameras.html",
       "catalogUrl": "https://whardy.github.io/sandbox/california-camera-desk/camera-catalog.json",
@@ -413,31 +413,31 @@
         "listedUniqueEndpoints": 5964,
         "checkedUniqueEndpoints": 5964,
         "uncheckedUniqueEndpoints": 0,
-        "indeterminateUniqueEndpoints": 153,
+        "indeterminateUniqueEndpoints": 150,
         "imageChecks": 3645,
         "videoChecks": 2319,
-        "pngFrameChecks": 1423,
-        "knownPlaceholderImages": 903,
+        "pngFrameChecks": 1430,
+        "knownPlaceholderImages": 904,
         "hlsCorsIncompatible": 0,
         "methodCounts": {
           "image-decoded": 3639,
           "image-decode-attempt": 6,
-          "ffmpeg-decoded-segment": 1423,
-          "hls-segment-attempt": 894,
+          "hls-segment-attempt": 887,
+          "ffmpeg-decoded-segment": 1430,
           "hls-segment-structure": 2
         },
         "statusCounts": {
-          "available": 4161,
-          "unavailable": 1650,
-          "unchecked": 153
+          "available": 4167,
+          "unavailable": 1647,
+          "unchecked": 150
         },
         "successTtlHours": 168.0,
         "failureTtlHours": 48.0,
         "method": "One bounded decode attempt per listed image endpoint; HLS master, child, segment and FFmpeg frame attempts where each prior stage is reachable. Browser playback is sampled separately."
       },
       "sourceAuditUrl": "https://whardy.github.io/sandbox/california-camera-desk/source-audit.json",
-      "sha256": "75d66189d2b4e4546fa68283f617b8e453714e2a0940b9f16d964fb6ca56e1b7",
-      "bytes": 12354473
+      "sha256": "64ae6ca5a1327052d0f93bb84dbf805817dd686da4ee1d625a429519349b8fd2",
+      "bytes": 12355016
     },
     {
       "state": "WA",
